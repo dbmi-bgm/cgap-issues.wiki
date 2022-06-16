@@ -1,0 +1,1 @@
+[Legal](https://cgap.hms.harvard.edu/legal) | [FAQ](https://cgap.hms.harvard.edu/faq)
