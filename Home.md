@@ -1,10 +1,10 @@
 # Welcome to the CGAP wiki!
 
-The CGAP (Clinical Genome Analysis Platform) ecosystem is composed of many repositories that have been developed over a number of years. With a few small exceptions, most of our source code is available in GitHub repositories with an open source license of some kind. Our goal is to use this wiki as a central source for high-level and cross-repository resources for and documentation of the CGAP project. However, we're very conscious of the fact that there's more to open source than just dumping text into an open source repository. For more information on our current approach to open source and how it relates to the future of CGAP, see the section below.
+## Background
 
-Editing will be limited to collaborators for the foreseeable future, but if you have a new page or edit request, please feel free to create an issue. Please check out our Contribution Guide before creating any issues or posts.
+The CGAP (Clinical Genome Analysis Platform) ecosystem is composed of many repositories that have been developed over a number of years. Our goal is to use this wiki as a central source for high-level and cross-repository documentation of the CGAP project. However, we're very conscious of the fact that there's more to open source than just dumping text into an open source repository. For more information on our current approach to open source and how it relates to the future of CGAP, see the Future of CGAP section below.
 
-We look forward to working with you!
+Please view our Contribution Guide before creating any issues or posts. Wiki editing will be limited to collaborators for the foreseeable future, but if you have a new page or edit request, please feel free to create a ticket using the methods described there.
 
 ## The Future of CGAP
 Our goal is to build a strong, robust, and supportive community of multidisciplinary users and contributors that can help make CGAP the best tool it can be.
