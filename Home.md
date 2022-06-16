@@ -1,11 +1,17 @@
 # Welcome to the CGAP wiki!
 
-The CGAP (Clinical Genome Analysis Platform) project runs on code from multiple repositories scattered across a few different Github organizations listed in the organization readme. To keep things tidy, our goal is to use this wiki as a central source for high-level and cross-repository resources for and documentation of the CGAP project. 
+The CGAP (Clinical Genome Analysis Platform) ecosystem is composed of many repositories that have been developed over a number of years. With a few small exceptions, most of our source code is available in GitHub repositories with an open source license of some kind. Our goal is to use this wiki as a central source for high-level and cross-repository resources for and documentation of the CGAP project. However, we're very conscious of the fact that there's more to open source than just dumping text into an open source repository. For more information on our current approach to open source and how it relates to the future of CGAP, see the section below.
 
-Editing will be limited to collaborators for the foreseeable future, but if you have a new page or edit request, please feel free to create an issue. Please check out our Code of Conduct before creating any issues or posts.
+Editing will be limited to collaborators for the foreseeable future, but if you have a new page or edit request, please feel free to create an issue. Please check out our Contribution Guide before creating any issues or posts.
 
 We look forward to working with you!
 
+## The Future of CGAP
+Our goal is to build a strong, robust, and supportive community of multidisciplinary users and contributors that can help make CGAP the best tool it can be.
+
+The first step in that is making it possible at all to create more than one CGAP. Originally, that was not possible, but we've spent over a year prototyping and testing the technology needed to create high quality, secure, deployments in a relatively automatic way. Some configuration and tuning is still needed, but we're making definite progress, and testing that with a small number of hospital systems.
+
+The next step going forward is to make all of that possible to do in a self-serve way. We're aiming to have this new set of tools ready for public testing in 2023, and will update here once more information is available, or if plans change. Until then, support from our team may be necessary to get CGAP up-and-running on your cloud infrastructure. If you're interested in doing this for your organization, please contact us at [cgap-support@hms-dbmi.atlassian.net](mailto:cgap-support@hms-dbmi.atlassian.net?subject=%5BMy%20Organization%5D%20wants%20to%20Partner%20with%20CGAP).
 
 ## Useful Links:
 To learn more about CGAP's features and applications, visit our [marketing website (cgap.hms.harvard.edu)](https://cgap.hms.harvard.edu).
